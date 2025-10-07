@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kashi Specific Pujas</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    body {
+      background: linear-gradient(to bottom right, #fffbea, #fff6d1);
+      scroll-behavior: smooth;
+    }
+    .glass {
+      background: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+  </style>
+</head>
+<body class="text-gray-800">
+
+<!-- Hero Section -->
+<section class="relative h-screen flex items-center justify-center text-center overflow-hidden">
+  <!-- Fullscreen Video Background -->
+  <video autoplay muted loop playsinline class="absolute top-0 left-0 w-full h-full object-cover object-center opacity-0 animate-[fadeIn_1.5s_ease-in-out_forwards]">
+    <source src="KPV-1.mp4" type="video/mp4">
+  </video>
+
+  <!-- Gradient Glow Overlay -->
+  <div class="absolute inset-0 bg-gradient-to-t from-yellow-600/20 via-transparent to-transparent animate-pulse"></div>
+
+  <!-- Mandala Glow Symbol -->
+  <img src="mandala-bg.svg" class="absolute w-64 opacity-10 top-10 left-1/2 -translate-x-1/2 animate-[spin-slow_60s_linear_infinite]" alt="Mandala">
+
+  <!-- Dark Overlay -->
+  <div class="absolute inset-0 bg-black/60"></div>
+
+  <!-- Hero Content -->
+  <div class="relative z-10 max-w-3xl px-6">
+    <h1 class="text-4xl md:text-5xl font-bold text-white leading-tight " data-aos="fade-up" data-aos-duration="1400">
+      Experience the Divine Rituals With the <br>
+      <span class="bg-gradient-to-r from-yellow-400 via-orange-400 to-yellow-500 bg-clip-text text-transparent animate-[shine_3s_linear_infinite]">Specific Pujas of Kashi</span>
+    </h1>
+    <p class="text-gray-300 font-semibold mt-4 text-lg" data-aos="fade-right" data-aos-duration="1400">यत्र भक्तिः तत्र देवता।</p>
+
+    <a href="#pujas"
+      class="relative inline-block mt-6 px-8 py-3 font-semibold text-white bg-gradient-to-r from-orange-500 to-yellow-500 rounded-full overflow-hidden transition-all duration-500 ease-in-out hover:scale-105 hover:shadow-[0_0_20px_rgba(255,165,0,0.6)]" data-aos="fade-down" data-aos-duration="1400">
+      <span class="relative z-10">Book Your Specific Pooja</span>
+      <span class="absolute inset-0 bg-gradient-to-r from-yellow-400 to-orange-600 opacity-0 hover:opacity-100 transition-opacity duration-500 ease-in-out"></span>
+    </a>
+  </div>
+
+  <!-- Custom Animations -->
+  <style>
+    @keyframes fadeIn { to { opacity: 1; } }
+    @keyframes spin-slow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes shine { 0% { background-position: 0% 50%; } 100% { background-position: 100% 50%; } }
+  </style>
+</section>
+
+<!-- About Section -->
+<section id="about" class="relative py-24 px-6 md:px-20 bg-gradient-to-br from-yellow-50 via-orange-50 to-yellow-100 overflow-hidden">
+  
+  <!-- Decorative Background -->
+  <div class="absolute inset-0 bg-[url('mandala-bg.svg')] bg-no-repeat bg-center opacity-5"></div>
+
+  <!-- Content -->
+  <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-10 relative z-10" data-aos="fade-up">
+
+    <!-- Image -->
+    <div class="md:w-1/2" data-aos="fade-right" data-aos-duration="1200">
+      <img src="ghat.jpeg" alt="Kashi Ghat" class="rounded-3xl shadow-2xl transition-transform duration-[2500ms] hover:scale-105 will-change-transform">
+    </div>
+
+    <!-- Text -->
+    <div class="md:w-1/2 text-center md:text-left border-l-4 border-yellow-600 pl-6">
+      <h2 class="text-5xl font-extrabold text-yellow-800 mb-4">About Kashi</h2>
+      <p class="text-lg text-gray-700 leading-relaxed mb-6">
+        Kashi (Varanasi) — the eternal city of light — stands as one of the world’s oldest living cities and the spiritual heart of India.
+        Every ritual, every mantra chanted here echoes through ages, offering liberation from the cycle of birth and karma.
+      </p>
+      <p class="text-lg text-gray-700 leading-relaxed mb-6">
+        Situated along the sacred Ganga, Kashi’s ghats witness countless divine ceremonies daily. From
+        <span class="font-semibold text-orange-600">Rudrabhishek</span> to <span class="font-semibold text-orange-600">Ganga Aarti</span>, every puja holds a promise — of peace, purity, and prosperity.
+      </p>
+
+      <!-- Quote -->
+      <div class="italic text-yellow-700 bg-white/60 rounded-xl px-5 py-3 shadow-md mb-6">
+        <p>“काशी विश्वनाथ की नगरी – जहाँ हर श्वास में शिव बसते हैं।”</p>
+        <p class="text-sm text-gray-600 mt-1">— The City Where Every Breath is a Prayer</p>
+      </div>
+
+      <!-- Stats -->
+      <div class="flex justify-center md:justify-start gap-8 mb-8">
+        <div>
+          <h3 class="text-3xl font-bold text-orange-600">10,000+</h3>
+          <p class="text-gray-700">Pujas Performed</p>
+        </div>
+        <div>
+          <h3 class="text-3xl font-bold text-orange-600">5,000+</h3>
+          <p class="text-gray-700">Devotees Served</p>
+        </div>
+      </div>
+
+      <!-- Button -->
+      <button
+        class="relative inline-block px-8 py-3 font-semibold text-white bg-gradient-to-r from-orange-500 to-yellow-500 rounded-full overflow-hidden transition-all duration-500 ease-in-out hover:scale-105 hover:shadow-[0_0_20px_rgba(255,165,0,0.6)]">
+        <span class="relative z-10">Know More</span>
+        <span
+          class="absolute inset-0 bg-gradient-to-r from-yellow-400 to-orange-600 opacity-0 hover:opacity-100 transition-opacity duration-500 ease-in-out"></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Floating Animation Keyframes -->
+  <style>
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+  </style>
+</section>
+
+
+
+  <!-- Puja List Section -->
+  <section id="pujas" class="py-20 bg-gradient-to-br from-yellow-50 to-white" data-aos="fade-up">
+    <div class="max-w-6xl mx-auto text-center">
+      <h2 class="text-4xl font-bold text-yellow-800 mb-10">Kashi Specific Pujas</h2>
+      <div class="grid md:grid-cols-3 sm:grid-cols-2 grid-cols-1 gap-8 px-4">
+
+        <!-- Puja Card -->
+        <div onclick="openPuja('rudrabhishek.html')" class="cursor-pointer group glass p-6 rounded-2xl shadow-xl hover:scale-105 transition transform duration-300 bg-white/70" data-aos="zoom-in-up" data-aos-duration="800">
+          <img src="Rudrabhishek.jpeg" alt="Rudrabhishek Puja" class="rounded-xl w-full h-52 object-cover mb-4">
+          <h3 class="text-2xl font-semibold text-orange-700 group-hover:text-yellow-800">Rudrabhishek Puja</h3>
+          <p class="mt-2 text-gray-600 text-sm">Performed to please Lord Shiva and remove all negativities.</p>
+
+          <button onclick="openPuja('rudrabhishek.html')"
+          class="relative mt-6 inline-block px-6 py-2 font-semibold text-white bg-gradient-to-r from-orange-500 to-yellow-500 rounded-full overflow-hidden transition-all duration-500 ease-in-out hover:scale-105 hover:shadow-[0_0_15px_rgba(255,165,0,0.7)]">
+          <span class="relative z-10">Book Now</span>
+          <span
+            class="absolute inset-0 bg-gradient-to-r from-yellow-400 to-orange-600 opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-in-out"></span>
+        </div>
+
+        <div onclick="openPuja('mahamrityunjaya.html')" class="cursor-pointer group glass p-6 rounded-2xl shadow-xl hover:scale-105 transition transform duration-300 bg-white/70" data-aos="zoom-in-up" data-aos-duration="800">
+          <img src="Mahamritunjay.jpeg" alt="Mahamrityunjaya Puja" class="rounded-xl w-full h-52 object-cover mb-4">
+          <h3 class="text-2xl font-semibold text-orange-700 group-hover:text-yellow-800">Mahamrityunjaya Puja</h3>
+          <p class="mt-2 text-gray-600 text-sm">A life-protecting puja invoking Lord Shiva’s blessings for longevity.</p>
+          <button onclick="openPuja('rudrabhishek.html')"
+          class="relative mt-6 inline-block px-6 py-2 font-semibold text-white bg-gradient-to-r from-orange-500 to-yellow-500 rounded-full overflow-hidden transition-all duration-500 ease-in-out hover:scale-105 hover:shadow-[0_0_15px_rgba(255,165,0,0.7)]">
+          <span class="relative z-10">Book Now</span>
+          <span
+            class="absolute inset-0 bg-gradient-to-r from-yellow-400 to-orange-600 opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-in-out"></span>
+        </div>
+
+        <div onclick="openPuja('ganga-aarti.html')" class="cursor-pointer group glass p-6 rounded-2xl shadow-xl hover:scale-105 transition transform duration-300 bg-white/70" data-aos="zoom-in-up" data-aos-duration="800">
+          <img src="Ganga.jpeg" alt="Ganga Aarti" class="rounded-xl w-full h-52 object-cover mb-4">
+          <h3 class="text-2xl font-semibold text-orange-700 group-hover:text-yellow-800">Ganga Aarti</h3>
+          <p class="mt-2 text-gray-600 text-sm">A divine evening ritual performed on the ghats of River Ganga.</p>
+          <button onclick="openPuja('rudrabhishek.html')"
+          class="relative mt-6 inline-block px-6 py-2 font-semibold text-white bg-gradient-to-r from-orange-500 to-yellow-500 rounded-full overflow-hidden transition-all duration-500 ease-in-out hover:scale-105 hover:shadow-[0_0_15px_rgba(255,165,0,0.7)]">
+          <span class="relative z-10">Book Now</span>
+          <span
+            class="absolute inset-0 bg-gradient-to-r from-yellow-400 to-orange-600 opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-in-out"></span>
+        </div>
+
+        <div onclick="openPuja('tripindi-shradh.html')" class="cursor-pointer group glass p-6 rounded-2xl shadow-xl hover:scale-105 transition transform duration-300 bg-white/70" data-aos="zoom-in-up" data-aos-duration="800">
+          <img src="shradh.jpeg" alt="Tripindi Shradh" class="rounded-xl w-full h-52 object-cover mb-4">
+          <h3 class="text-2xl font-semibold text-orange-700 group-hover:text-yellow-800">Tripindi Shradh</h3>
+          <p class="mt-2 text-gray-600 text-sm">A ritual for ancestors to attain peace and moksha.</p>
+          <button onclick="openPuja('rudrabhishek.html')"
+          class="relative mt-6 inline-block px-6 py-2 font-semibold text-white bg-gradient-to-r from-orange-500 to-yellow-500 rounded-full overflow-hidden transition-all duration-500 ease-in-out hover:scale-105 hover:shadow-[0_0_15px_rgba(255,165,0,0.7)]">
+          <span class="relative z-10">Book Now</span>
+          <span
+            class="absolute inset-0 bg-gradient-to-r from-yellow-400 to-orange-600 opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-in-out"></span>
+        </div>
+
+        <div onclick="openPuja('navgraha-shanti.html')" class="cursor-pointer group glass p-6 rounded-2xl shadow-xl hover:scale-105 transition transform duration-300 bg-white/70" data-aos="zoom-in-up" data-aos-duration="800">
+          <img src="Navgrah.jpeg" alt="Navgraha Shanti Puja" class="rounded-xl w-full h-52 object-cover mb-4">
+          <h3 class="text-2xl font-semibold text-orange-700 group-hover:text-yellow-800">Navgraha Shanti Puja</h3>
+          <p class="mt-2 text-gray-600 text-sm">Performed to balance planetary energies and remove doshas.</p>
+          <button onclick="openPuja('rudrabhishek.html')"
+          class="relative mt-6 inline-block px-6 py-2 font-semibold text-white bg-gradient-to-r from-orange-500 to-yellow-500 rounded-full overflow-hidden transition-all duration-500 ease-in-out hover:scale-105 hover:shadow-[0_0_15px_rgba(255,165,0,0.7)]">
+          <span class="relative z-10">Book Now</span>
+          <span
+            class="absolute inset-0 bg-gradient-to-r from-yellow-400 to-orange-600 opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-in-out"></span>
+        </div>
+
+        <div onclick="openPuja('kashi-anna-daan.html')" class="cursor-pointer group glass p-6 rounded-2xl shadow-xl hover:scale-105 transition transform duration-300 bg-white/70" data-aos="zoom-in-up" data-aos-duration="800">
+          <img src="Anna dan.jpeg" alt="Kashi Anna Daan" class="rounded-xl w-full h-52 object-cover mb-4">
+          <h3 class="text-2xl font-semibold text-orange-700 group-hover:text-yellow-800">Kashi Anna Daan</h3>
+          <p class="mt-2 text-gray-600 text-sm">Offering food to the needy, considered the highest virtue in Kashi.</p>
+          <button onclick="openPuja('rudrabhishek.html')"
+          class="relative mt-6 inline-block px-6 py-2 font-semibold text-white bg-gradient-to-r from-orange-500 to-yellow-500 rounded-full overflow-hidden transition-all duration-500 ease-in-out hover:scale-105 hover:shadow-[0_0_15px_rgba(255,165,0,0.7)]">
+          <span class="relative z-10">Book Now</span>
+          <span
+            class="absolute inset-0 bg-gradient-to-r from-yellow-400 to-orange-600 opacity-0 group-hover:opacity-100 transition-opacity duration-500 ease-in-out"></span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <script>
+    AOS.init();
+    function openPuja(page) {
+      window.location.href = page;
+    }
+  </script>
+</body>
+</html>
